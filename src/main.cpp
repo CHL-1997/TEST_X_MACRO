@@ -21,7 +21,10 @@ typedef struct function_t
 } function_t;
 
 #define XX(name) {#name, name},
-static function_t functions[] = {FUNCTION_TEST};
+static function_t functions[] = 
+{
+	FUNCTION_TEST
+};
 #undef XX
 
 int main(int argc, char **argv)
