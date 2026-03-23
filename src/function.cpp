@@ -4,6 +4,8 @@
 using std::cout;
 using std::endl;
 
+/* 测试函数定义文件 */
+
 void test01(int a, int b)
 {
     cout << "this is test01" << endl;

@@ -1,5 +1,5 @@
 /*
-X_MACRO的用法
+	X_MACRO的用法
 */
 #include <iostream>
 #include <string.h>
@@ -20,6 +20,7 @@ typedef struct function_t
 	void (*func)(int a, int b);
 } function_t;
 
+/* 定义函数指针数组，将函数名和函数指针关联起来 */
 #define XX(name) {#name, name},
 static function_t functions[] = 
 {
