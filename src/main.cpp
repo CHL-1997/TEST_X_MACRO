@@ -21,12 +21,12 @@ typedef struct function_t
 } function_t;
 
 /* 定义函数指针数组，将函数名和函数指针关联起来 */
-#define XX(name) {#name, name},
 static function_t functions[] = 
 {
+#define XX(name) {#name, name},
 	FUNCTION_TEST
-};
 #undef XX
+};
 
 int main(int argc, char **argv)
 {

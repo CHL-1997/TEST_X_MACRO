@@ -1,2 +1,5 @@
 #忽略 .vscode 文件夹
 .vscode/
+
+#忽略成果物路径
+output/
